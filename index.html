@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prarthana I R | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+transition:0.3s;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+background:#0f172a;
+padding:15px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+.toggle{
+background:#3b82f6;
+border:none;
+color:white;
+padding:6px 12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:linear-gradient(120deg,#0f172a,#334155);
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+}
+
+.hero-img{
+width:160px;
+height:160px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #3b82f6;
+box-shadow:0 0 25px rgba(59,130,246,0.6);
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+box-shadow:0 0 10px rgba(59,130,246,0.4);
+}
+to{
+box-shadow:0 0 35px rgba(59,130,246,0.8);
+}
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero span{
+color:#3b82f6;
+}
+
+.btn{
+padding:12px 25px;
+border-radius:30px;
+margin:10px;
+display:inline-block;
+text-decoration:none;
+font-weight:600;
+}
+
+.btn1{
+background:#3b82f6;
+color:white;
+}
+
+.btn2{
+border:2px solid white;
+color:white;
+}
+
+/* SECTIONS */
+
+section{
+max-width:1000px;
+margin:auto;
+padding:80px 20px;
+}
+
+h2{
+margin-bottom:25px;
+color:#0f172a;
+}
+
+/* ABOUT */
+
+.about{
+display:flex;
+align-items:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.about img{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid #3b82f6;
+}
+
+/* SKILLS */
+
+.skill-bar{
+margin-bottom:25px;
+}
+
+.bar{
+background:#e2e8f0;
+height:10px;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+background:#3b82f6;
+height:10px;
+border-radius:20px;
+animation:fillBar 2s ease forwards;
+}
+
+@keyframes fillBar{
+from{width:0}
+}
+
+/* EDUCATION */
+
+.timeline{
+border-left:3px solid #3b82f6;
+padding-left:20px;
+}
+
+.timeline-item{
+margin-bottom:20px;
+}
+
+/* CERTIFICATIONS */
+
+.cert-list{
+padding-left:20px;
+}
+
+.cert-list li{
+margin-bottom:10px;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+border-radius:12px;
+padding:20px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+}
+
+.project img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.tags{
+margin-top:10px;
+}
+
+.tags span{
+background:#e2e8f0;
+padding:5px 10px;
+border-radius:20px;
+font-size:12px;
+margin-right:6px;
+}
+
+.project-buttons{
+margin-top:12px;
+}
+
+.github-btn{
+padding:7px 14px;
+background:#3b82f6;
+color:white;
+text-decoration:none;
+border-radius:6px;
+font-size:14px;
+margin-right:8px;
+}
+
+.demo-btn{
+padding:7px 14px;
+border:1px solid #3b82f6;
+color:#3b82f6;
+text-decoration:none;
+border-radius:6px;
+font-size:14px;
+}
+
+/* CONTACT */
+
+.contact a{
+color:#3b82f6;
+text-decoration:none;
+}
+
+/* SOCIAL */
+
+.social{
+text-align:center;
+margin-top:20px;
+}
+
+.social a{
+margin:0 15px;
+color:#3b82f6;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* DARK MODE */
+
+.dark{
+background:#020617;
+color:#e2e8f0;
+}
+
+.dark nav{
+background:#020617;
+}
+
+.dark .project{
+background:#0f172a;
+color:white;
+}
+
+.dark h2{
+color:white;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:32px;
+}
+
+.about{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h2>Prarthana I R</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button class="toggle" onclick="toggleMode()">🌙</button>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<img src="photo.jpg" class="hero-img">
+
+<h1>Hello I'm <span>Prarthana I R</span></h1>
+
+<h3 id="typing"></h3>
+
+<p>
+MCA student passionate about Software Development,
+Machine Learning and Data Analytics.
+</p>
+
+<a href="#projects" class="btn btn1">View Projects</a>
+
+<a href="Resume.pdf.jpeg" class="btn btn2">Download Resume</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="about">
+
+<img src="photo.jpg">
+
+<p>
+
+I am <b>Prarthana I R</b>, currently pursuing MCA.
+I enjoy building web applications, machine learning models
+and exploring modern technologies.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skill-bar">Python
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill-bar">JavaScript & React
+<div class="bar"><div class="fill" style="width:70%"></div></div>
+</div>
+
+<div class="skill-bar">HTML & CSS
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill-bar">Flutter
+<div class="bar"><div class="fill" style="width:60%"></div></div>
+</div>
+
+<div class="skill-bar">Machine Learning
+<div class="bar"><div class="fill" style="width:55%"></div></div>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h3>MCA</h3>
+<p>Currently Pursuing</p>
+</div>
+
+<div class="timeline-item">
+<h3>Bachelor Degree in Computer Science</h3 >
+<p>Completed Internship in Software Testing</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+
+<section>
+
+<h2>Certifications</h2>
+
+<ul class="cert-list">
+
+<li>Full Stack Development Add-on Course</li>
+<li>Participated in Hackathon</li>
+<li>Published a Book</li>
+<li>Attended Technical Webinars</li>
+
+</ul>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="project1.png">
+
+<h3>Kerala Weather Predictor</h3>
+
+<p>Machine learning weather prediction system.</p>
+
+<div class="tags">
+
+<span>Python</span>
+<span>ML</span>
+
+</div>
+
+<div class="project-buttons">
+
+<a href="#" class="github-btn">GitHub</a>
+<a href="#" class="demo-btn">Live Demo</a>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="project2.png">
+
+<h3>College Bus Management</h3>
+
+<p>React application for managing transportation.</p>
+
+<div class="tags">
+
+<span>React</span>
+<span>JavaScript</span>
+
+</div>
+
+<div class="project-buttons">
+
+<a href="#" class="github-btn">GitHub</a>
+<a href="#" class="demo-btn">Live Demo</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p>Email: irprarthana@gmail.com</p>
+
+<p>GitHub: <a href="#">github.com/user-prarthana</a></p>
+
+<p>LinkedIn: <a href="#">LinkedIn Profile</a></p>
+
+<p>Location: Thrissur, Kerala</p>
+
+<div class="social">
+
+<a href="#">GitHub</a>
+<a href="#">LinkedIn</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2025 Prarthana I R</p>
+
+</footer>
+
+<script>
+
+/* DARK MODE */
+
+function toggleMode(){
+document.body.classList.toggle("dark");
+}
+
+/* TYPING EFFECT */
+
+const roles=[
+"Software Developer",
+"Data Analyst",
+"Software Testing",
+"Data Enthusiast"
+];
+
+let roleIndex=0;
+let charIndex=0;
+let currentRole="";
+let isDeleting=false;
+
+function typeEffect(){
+
+let display=document.getElementById("typing");
+
+currentRole=roles[roleIndex];
+
+if(!isDeleting){
+display.textContent=currentRole.substring(0,charIndex++);
+}else{
+display.textContent=currentRole.substring(0,charIndex--);
+}
+
+let speed=isDeleting?50:100;
+
+if(!isDeleting && charIndex===currentRole.length+1){
+speed=1500;
+isDeleting=true;
+}
+
+else if(isDeleting && charIndex===0){
+isDeleting=false;
+roleIndex++;
+if(roleIndex===roles.length){
+roleIndex=0;
+}
+}
+
+setTimeout(typeEffect,speed);
+
+}
+
+typeEffect();
+
+</script>
+
+</body>
+</html>
